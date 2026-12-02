@@ -31379,5 +31379,148 @@
    "Très petit ou tout récent : budget incertain",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJtx3wrxY7yRIRgkpodaiw7ks",
+  "name": "Botanic Bliss",
+  "cat": "paysagiste",
+  "type": "Travaux généraux",
+  "address": "Rte des Borrels, 83250 La Londe-les-Maures",
+  "lat": 43.1715711,
+  "lng": 6.2035997,
+  "km": 10,
+  "phone": "06 62 17 67 89",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5471504834872494722&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 0,
+  "price": 0,
+  "score": 42,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les devis se demandent en ligne, avec photos de réalisations",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJr3sNQwA7yRIRXowA693zOxs",
+  "name": "Château pas du cerf",
+  "cat": "chambre d'hôtes",
+  "type": "Chambre d'hôtes",
+  "address": "5920 Rte de Collobrieres, 83250 La Londe-les-Maures",
+  "lat": 43.193376799999996,
+  "lng": 6.2089723999999995,
+  "km": 12,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=1962430197105986654&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 0,
+  "price": 0,
+  "score": 48,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJIU_OjJc7yRIROBtJEZi8NLc",
+  "name": "Les 3èmes Borrels",
+  "cat": "chambre d'hôtes",
+  "type": "Chambre d'hôtes",
+  "address": "3899 CHEMIN DES BORRELS, Troisième Borrel S, 83400 Hyères",
+  "lat": 43.165659999999995,
+  "lng": 6.184952,
+  "km": 8,
+  "phone": "06 23 83 32 17",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=13201383769040821048&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 0,
+  "price": 0,
+  "score": 58,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJQaYdcUElyRIRxW62Eejg4aI",
+  "name": "Gîte Gili Bastideneuve des Oliviers",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "83250 La Londe-les-Maures, France",
+  "lat": 43.144104,
+  "lng": 6.220830899999999,
+  "km": 10,
+  "phone": "",
+  "site": "https://www.booking.com/hotel/fr/gite-gili-bastideneuve-des-oliviers.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-15655757&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-15655757_grp-1_gendate-20261128",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=11736909391238426309&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 0,
+  "price": 0,
+  "score": 43,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJ7-a9_rQ6yRIR36sPxmDcgIk",
+  "name": "Mas Vilarosa",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "120 Notre Dame des Maures, 83250 La Londe-les-Maures",
+  "lat": 43.1628474,
+  "lng": 6.2192668,
+  "km": 10,
+  "phone": "06 60 93 47 25",
+  "site": "https://www.facebook.com/masvilarosa",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=9908161488412978143&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 3,
+  "price": 0,
+  "score": 43,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJR4fLQgAjyRIRmyVuj1XT7Hk",
+  "name": "Force de Fleurs",
+  "cat": "fleuriste",
+  "type": "Fleuriste",
+  "address": "44WX+44, 83400 Hyères",
+  "lat": 43.1453978,
+  "lng": 6.1478905,
+  "km": 5,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=8785629337525036443&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-02",
+  "reviews": 1,
+  "price": 0,
+  "score": 39,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
