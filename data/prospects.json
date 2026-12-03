@@ -31522,5 +31522,97 @@
    "Très petit ou tout récent : budget incertain",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJj5cIdfwZyRIRMWPwuWXlIL0",
+  "name": "Altech",
+  "cat": "plombier",
+  "type": "Plombier",
+  "address": "1919 Av. Abel Gance, 83130 La Garde",
+  "lat": 43.1162694,
+  "lng": 5.9843854,
+  "km": 10,
+  "phone": "09 50 85 81 51",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=13628144697497117489&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-03",
+  "reviews": 3,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les urgences et les devis arrivent par Google",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJWchhvV4ZyRIRVHKUk84zFnw",
+  "name": "Bevanda ent.",
+  "cat": "plombier",
+  "type": "Plombier",
+  "address": "160 Av. Pierre le Goffic, 83130 La Garde",
+  "lat": 43.128723799999996,
+  "lng": 5.9976006,
+  "km": 9,
+  "phone": "06 14 08 28 51",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=8941391072522957396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-03",
+  "reviews": 1,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les urgences et les devis arrivent par Google",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJmUluep5MkS0RdESWiQQRmBU",
+  "name": "Tomana ELEC",
+  "cat": "électricien",
+  "type": "Électricien",
+  "address": "60 Rue des Tourterelles, 83130 La Garde",
+  "lat": 43.1203012,
+  "lng": 5.9860583,
+  "km": 10,
+  "phone": "06 50 09 16 21",
+  "site": "https://tomanaelec.wixsite.com/tomana-elec",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=1556012382442374260&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-03",
+  "reviews": 35,
+  "price": 0,
+  "score": 58,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJkWTzKm0ZyRIRtGZpTYy0FUo",
+  "name": "Rabhi électricité 83",
+  "cat": "électricien",
+  "type": "Électricien",
+  "address": "29 Rue Victor Agostini, 83130 La Garde",
+  "lat": 43.1211561,
+  "lng": 5.985793,
+  "km": 10,
+  "phone": "06 07 39 40 68",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5338371448004765364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-03",
+  "reviews": 16,
+  "price": 0,
+  "score": 63,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
