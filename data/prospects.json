@@ -31614,5 +31614,169 @@
   "reasons": [
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJjwH_zEIZyRIRL34P6dbViiQ",
+  "name": "Spj Menuiserie",
+  "cat": "menuisier",
+  "type": "Fabricant",
+  "address": "863 Av. Maréchal de Lattre de Tassigny, 83130 La Garde",
+  "lat": 43.1136072,
+  "lng": 5.992006099999999,
+  "km": 10,
+  "phone": "04 94 27 31 93",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=2633152051161300527&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 6,
+  "price": 0,
+  "score": 55,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : un portfolio de réalisations rassure avant un devis",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJQ2n2ZAYZyRIRTCAMryn-Ny0",
+  "name": "du jardin au paysage",
+  "cat": "paysagiste",
+  "type": "Travaux généraux",
+  "address": "939 Av. Maréchal de Lattre de Tassigny, 83130 La Garde",
+  "lat": 43.1135098,
+  "lng": 5.9947512,
+  "km": 9,
+  "phone": "06 89 31 20 36",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=3258352310409764940&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 4,
+  "price": 0,
+  "score": 42,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les devis se demandent en ligne, avec photos de réalisations",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJ0Q1yW0IZyRIRKgQuEYDJRg0",
+  "name": "Sodip",
+  "cat": "carrosserie",
+  "type": "Garage automobile",
+  "address": "1094 Av. Maréchal de Lattre de Tassigny, 83130 La Garde",
+  "lat": 43.113023,
+  "lng": 5.9970136,
+  "km": 9,
+  "phone": "04 94 21 21 88",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=956673522744034346&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 1,
+  "price": 0,
+  "score": 32,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJB5ftn0gbyRIRWrHNO2OgCpE",
+  "name": "Car intact",
+  "cat": "carrosserie",
+  "type": "",
+  "address": "20 Chem. de Sainte-Marguerite, 83130 La Garde",
+  "lat": 43.1154955,
+  "lng": 5.9814392,
+  "km": 10,
+  "phone": "06 63 43 57 43",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=10451342233332199770&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 8,
+  "price": 0,
+  "score": 47,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJH8KpCgAZyRIRAFXcaTTbS6E",
+  "name": "Casa Francia",
+  "cat": "chambre d'hôtes",
+  "type": "Chambre d'hôtes",
+  "address": "1084 Av. Commandant Houot, 83130 La Garde",
+  "lat": 43.1077508,
+  "lng": 5.987965,
+  "km": 10,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=11622624281520526592&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 0,
+  "price": 0,
+  "score": 48,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJ_80Qd2YZyRIRcJoA7YDgirs",
+  "name": "Le Gîte Bonanno",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "181 Rue Jules Vallès, 83130 La Garde",
+  "lat": 43.1195187,
+  "lng": 5.9919055,
+  "km": 10,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=13513860476215270000&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 3,
+  "price": 0,
+  "score": 48,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJG_J5d2YZyRIRNzJPjGxniXY",
+  "name": "Le gîte BONANNO",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "83130 La Garde, France",
+  "lat": 43.1195259,
+  "lng": 5.991888100000001,
+  "km": 10,
+  "phone": "",
+  "site": "https://www.gites-de-france-var.fr/fiche-G2135?ORI=GMAPS",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=8541471884192985655&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-04",
+  "reviews": 0,
+  "price": 0,
+  "score": 43,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
  }
 ]
