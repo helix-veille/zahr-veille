@@ -36068,5 +36068,121 @@
    "Commerce bien installé, avec une vraie clientèle",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJ3eGlaKwZyRIRD2Tw4ce-1JU",
+  "name": "Crêperie KERLIZA",
+  "cat": "restaurant",
+  "type": "Boutique de desserts",
+  "address": "1215 Chem. des Plantades, 83130 La Garde",
+  "lat": 43.138901399999995,
+  "lng": 6.0227159,
+  "km": 8,
+  "phone": "04 94 21 09 74",
+  "site": "https://www.instagram.com/creperiekerliza?igsh=MXY5b3B2M2d3bHY3cA%3D%3D&utm_source=qr",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=10796463972412318735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-16",
+  "reviews": 664,
+  "price": 0,
+  "score": 72,
+  "verdict": "Fort besoin",
+  "reasons": [
+   "Secteur : les clients regardent la carte et réservent en ligne",
+   "Commerce très actif : beaucoup de clients, donc les moyens d’investir",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJUUQOWyQZyRIRVr6krJmRlVk",
+  "name": "Cut by Faustine",
+  "cat": "coiffeur",
+  "type": "Salon de coiffure",
+  "address": "19 Rue Maréchal Juin, 83220 Le Pradet",
+  "lat": 43.1070859,
+  "lng": 6.018088,
+  "km": 8,
+  "phone": "04 94 27 15 65",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=6455225730117975638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-16",
+  "reviews": 38,
+  "price": 0,
+  "score": 74,
+  "verdict": "Fort besoin",
+  "reasons": [
+   "Secteur : la prise de rendez-vous en ligne est devenue la norme",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJA_XDsCkZyRIRDbY_zrbWfd8",
+  "name": "Chez marine Institut",
+  "cat": "institut de beauté",
+  "type": "Institut de beauté",
+  "address": "246 Chem. de Tamagnon, 83260 La Crau",
+  "lat": 43.1383934,
+  "lng": 6.0491972,
+  "km": 6,
+  "phone": "06 16 31 53 14",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=16104263923179435533&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-16",
+  "reviews": 9,
+  "price": 0,
+  "score": 59,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : la prise de rendez-vous en ligne est devenue la norme",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJsxFplvsZyRIRLmypC8QEqlI",
+  "name": "Beauté Privée",
+  "cat": "institut de beauté",
+  "type": "Institut de beauté",
+  "address": "zac des castors, Rte de la Moutonne, 83320 Carqueiranne",
+  "lat": 43.110241599999995,
+  "lng": 6.0473165,
+  "km": 5,
+  "phone": "07 55 67 59 14",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5956578697206656046&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-16",
+  "reviews": 1,
+  "price": 0,
+  "score": 54,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : la prise de rendez-vous en ligne est devenue la norme",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJGSEt2hEZyRIRNKU7mBjLLU0",
+  "name": "L'orchidee Sauvage",
+  "cat": "onglerie",
+  "type": "Massage",
+  "address": "51 Rue Danton, 83130 La Garde",
+  "lat": 43.12321120000001,
+  "lng": 6.0114877,
+  "km": 8,
+  "phone": "06 69 72 71 84",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5561324421366129972&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-16",
+  "reviews": 9,
+  "price": 0,
+  "score": 53,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
