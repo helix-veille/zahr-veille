@@ -36184,5 +36184,75 @@
   "reasons": [
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJzazmplAZyRIR9-L5s189zZ0",
+  "name": "Couvreur La Garde : Les Tuiles du Thouars",
+  "cat": "électricien",
+  "type": "Couvreur",
+  "address": "15 Rue Léo Poupart, 83130 La Garde",
+  "lat": 43.1277883,
+  "lng": 6.0183770999999995,
+  "km": 8,
+  "phone": "04 84 83 44 21",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=11370812115431056119&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-17",
+  "reviews": 7,
+  "price": 0,
+  "score": 53,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJ0-oOjWsZyRIRJsNT69UvL1o",
+  "name": "Les Savels",
+  "cat": "maçon",
+  "type": "",
+  "address": "Les Savels, 83130 La Garde",
+  "lat": 43.118733,
+  "lng": 6.000584,
+  "km": 9,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=6498465383141589798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-17",
+  "reviews": 0,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les devis se demandent en ligne, avec photos de chantiers",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJ9R4l1FYYyRIRf1_1zAkVsew",
+  "name": "Autran",
+  "cat": "menuisier",
+  "type": "Fabricant",
+  "address": "83130 La Garde, France",
+  "lat": 43.1365719,
+  "lng": 6.033295000000001,
+  "km": 7,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=17055436395666300799&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-17",
+  "reviews": 0,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : un portfolio de réalisations rassure avant un devis",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
