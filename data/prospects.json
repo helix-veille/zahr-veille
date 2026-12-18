@@ -36254,5 +36254,99 @@
    "Très petit ou tout récent : budget incertain",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJib-R3kUjyRIRAbY1RVBBNEo",
+  "name": "Les Fleurs de Marcel",
+  "cat": "fleuriste",
+  "type": "",
+  "address": "154 Chem. des Muletiers, 83260 La Crau",
+  "lat": 43.1417688,
+  "lng": 6.0530629,
+  "km": 5,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5346970470609958401&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-18",
+  "reviews": 9,
+  "price": 0,
+  "score": 49,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJ3ZFwg64lyRIRoOCu89qrCiE",
+  "name": "Le XV De Départ",
+  "cat": "restaurant",
+  "type": "Restaurant français",
+  "address": "Les Salins d, 5 Pl. des Pêcheurs, 83400 Hyères",
+  "lat": 43.1162914,
+  "lng": 6.2007249,
+  "km": 7,
+  "phone": "04 94 36 09 71",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=2380904309898272928&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-18",
+  "reviews": 0,
+  "price": 0,
+  "score": 52,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : les clients regardent la carte et réservent en ligne",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJEW-izKAlyRIRrVlfQfatsSY",
+  "name": "Garrido rénovation",
+  "cat": "maçon",
+  "type": "Travaux généraux",
+  "address": "2025 Chem. Saint-Lazare, 83400 Hyères",
+  "lat": 43.116741999999995,
+  "lng": 6.176527,
+  "km": 5,
+  "phone": "07 67 38 14 40",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=2788200917489375661&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-18",
+  "reviews": 0,
+  "price": 0,
+  "score": 45,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les devis se demandent en ligne, avec photos de chantiers",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJHwuLxEAjyRIRt6SFDu7ZEhQ",
+  "name": "Les Olivades",
+  "cat": "restaurant",
+  "type": "Restaurant",
+  "address": "83400 Hyères, France",
+  "lat": 43.15,
+  "lng": 6.13333,
+  "km": 4,
+  "phone": "04 94 28 16 24",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=1446458046808433847&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-18",
+  "reviews": 0,
+  "price": 0,
+  "score": 52,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : les clients regardent la carte et réservent en ligne",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
