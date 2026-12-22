@@ -36587,5 +36587,144 @@
    "Commerce bien installé, avec une vraie clientèle",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJp9jydkcYyRIRybxiFI8PMh4",
+  "name": "Gemi",
+  "cat": "maçon",
+  "type": "Travaux généraux",
+  "address": "83130 La Garde, France",
+  "lat": 43.150287999999996,
+  "lng": 6.0389507,
+  "km": 7,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=2175818677170126025&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 0,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les devis se demandent en ligne, avec photos de chantiers",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJa4la2gcZyRIRAbGX7xioOuI",
+  "name": "GARAGE AUTO SERVICES",
+  "cat": "garage automobile",
+  "type": "Garage automobile",
+  "address": "253 Rue Robert Schumann, 83130 La Garde",
+  "lat": 43.1439893,
+  "lng": 6.029709800000001,
+  "km": 7,
+  "phone": "06 21 13 68 28",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=16301526626273308929&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 4,
+  "price": 0,
+  "score": 32,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJHUVwJvgZyRIRmzWmom1Er30",
+  "name": "AM CLEAN CARS MORGAN AUTOS",
+  "cat": "carrosserie",
+  "type": "Station de lavage automobile",
+  "address": "RN 97, QUARTIER, Pierrascas, 83130 La Garde",
+  "lat": 43.1492882,
+  "lng": 6.0319937999999995,
+  "km": 7,
+  "phone": "06 27 86 45 86",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=9056532613336282523&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 1,
+  "price": 0,
+  "score": 32,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJrXOzkUYYyRIRNvyyvAClgFg",
+  "name": "Borloz Eric",
+  "cat": "carrosserie",
+  "type": "Services",
+  "address": "73 Av. Joseph Louis Lambot, 83130 La Garde",
+  "lat": 43.147101299999996,
+  "lng": 6.0390866999999995,
+  "km": 7,
+  "phone": "04 94 75 03 49",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=6377278494941051958&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 11,
+  "price": 0,
+  "score": 57,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJJ61SbcUZyRIRw9AyAjZmgjs",
+  "name": "RM AUTOMOBILE",
+  "cat": "carrosserie",
+  "type": "Concessionnaire automobile",
+  "address": "815 Av. Irène et Jean Frédéric Joliot Curie, 83130 La Garde",
+  "lat": 43.1466881,
+  "lng": 6.04007,
+  "km": 7,
+  "phone": "06 14 96 69 76",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=4288102177361285315&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 77,
+  "price": 0,
+  "score": 64,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Commerce bien installé, avec une vraie clientèle",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJm4i0lDQjyRIR4AoonzLk6U0",
+  "name": "MYSAB CONDUITE",
+  "cat": "auto-école",
+  "type": "Établissement d'enseignement",
+  "address": "82 Av. Lieutenant Jean Toucas, 83260 La Crau",
+  "lat": 43.1479061,
+  "lng": 6.070391100000001,
+  "km": 5,
+  "phone": "04 94 48 12 76",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=5614269316563733216&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-22",
+  "reviews": 0,
+  "price": 0,
+  "score": 40,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : inscriptions et tarifs consultés en ligne",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
