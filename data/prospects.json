@@ -36726,5 +36726,53 @@
    "Très petit ou tout récent : budget incertain",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJG_J5d2YZyRIR9EjJxriCE68",
+  "name": "Le gîte bonanno",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "83130 La Garde, France",
+  "lat": 43.1195259,
+  "lng": 5.991888100000001,
+  "km": 10,
+  "phone": "",
+  "site": "https://www.booking.com/hotel/fr/le-gite-bonanno.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-9454576&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-9454576_grp-0_gendate-20261221",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=12615570711315564788&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-24",
+  "reviews": 0,
+  "price": 0,
+  "score": 43,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJG_J5d2YZyRIR1ABHpUcZmBw",
+  "name": "Le gîte BONANNO",
+  "cat": "gîte",
+  "type": "Hébergement",
+  "address": "83130 La Garde, France",
+  "lat": 43.1195259,
+  "lng": 5.991888100000001,
+  "km": 10,
+  "phone": "",
+  "site": "https://www.gites-de-france-var.fr/fiche-G2135?ORI=GMAPS",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=2060424625028268244&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-24",
+  "reviews": 0,
+  "price": 0,
+  "score": 43,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
  }
 ]
