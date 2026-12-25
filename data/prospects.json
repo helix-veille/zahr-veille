@@ -36774,5 +36774,52 @@
    "Très petit ou tout récent : budget incertain",
    "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
   ]
+ },
+ {
+  "id": "ChIJe9AUQJovyRIRDK738OFJRCc",
+  "name": "Giovanni Gelateria",
+  "cat": "pizzeria",
+  "type": "Marchand de glaces",
+  "address": "Bd du Front de Mer, 83250 La Londe-les-Maures",
+  "lat": 43.1158984,
+  "lng": 6.246937600000001,
+  "km": 11,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=2829467700654747148&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-25",
+  "reviews": 136,
+  "price": 0,
+  "score": 72,
+  "verdict": "Fort besoin",
+  "reasons": [
+   "Secteur : la commande à emporter en ligne fait gagner du temps au rush",
+   "Commerce bien installé, avec une vraie clientèle",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
+ },
+ {
+  "id": "ChIJC86myJklyRIRZ27il_xv7nc",
+  "name": "Fromages et Saveurs",
+  "cat": "traiteur",
+  "type": "Magasin d'alimentation",
+  "address": "94 Av. Albert Roux, 83250 La Londe-les-Maures",
+  "lat": 43.137575299999995,
+  "lng": 6.233262799999999,
+  "km": 10,
+  "phone": "04 94 21 99 40",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=8641967865641201255&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-25",
+  "reviews": 49,
+  "price": 0,
+  "score": 65,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : les commandes de fêtes et d’événements se préparent en ligne",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
