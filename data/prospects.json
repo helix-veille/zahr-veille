@@ -36821,5 +36821,52 @@
    "Secteur : les commandes de fêtes et d’événements se préparent en ligne",
    "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
   ]
+ },
+ {
+  "id": "ChIJoUXXghwvyRIR2-7DI_imkeE",
+  "name": "Villa Diane",
+  "cat": "chambre d'hôtes",
+  "type": "Chambre d'hôtes",
+  "address": "lotissement castel verde, 483 Rue Simone Veil, 83250 La Londe-les-Maures",
+  "lat": 43.1398473,
+  "lng": 6.243401200000001,
+  "km": 11,
+  "phone": "06 31 03 06 48",
+  "site": "https://www.facebook.com/p/Villa-Diane-100063474673672",
+  "kind": "plateforme",
+  "maps": "https://maps.google.com/?cid=16253956114838974171&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-26",
+  "reviews": 33,
+  "price": 0,
+  "score": 68,
+  "verdict": "Besoin moyen",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Renvoie seulement vers Facebook ou Instagram : pas de site à son nom"
+  ]
+ },
+ {
+  "id": "ChIJEQDnfQsvyRIRUQG6PDI6qP4",
+  "name": "Les Terrasses",
+  "cat": "chambre d'hôtes",
+  "type": "Chambre d'hôtes",
+  "address": "33 Chem. de la Colline, 83250 La Londe-les-Maures",
+  "lat": 43.1223699,
+  "lng": 6.259978200000001,
+  "km": 12,
+  "phone": "",
+  "site": "",
+  "kind": "sans_site",
+  "maps": "https://maps.google.com/?cid=18349980669162684753&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  "found": "2026-12-26",
+  "reviews": 3,
+  "price": 0,
+  "score": 48,
+  "verdict": "Faible besoin",
+  "reasons": [
+   "Secteur : les clients réservent en ligne avant de venir",
+   "Très petit ou tout récent : budget incertain",
+   "Aucun site relié à sa fiche Google : il perd les clients qui cherchent en ligne"
+  ]
  }
 ]
